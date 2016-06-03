@@ -1,0 +1,1 @@
+an old jailbreakMe code to do the actual jailbreak and install cydia 
